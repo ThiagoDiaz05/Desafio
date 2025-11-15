@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705233482430",
+    "project_id": "appdesafiofirebase",
+    "storage_bucket": "appdesafiofirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705233482430:android:6d08d8aee8d657376ee4ef",
+        "android_client_info": {
+          "package_name": "com.example.appdesafiosantafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgZ3D-cpA_0VjWjxU0j3hiBaIp5hCG8wM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
